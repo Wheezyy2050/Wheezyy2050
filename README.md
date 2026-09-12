@@ -4,12 +4,12 @@ I'm a software engineering student based in Midrand, South Africa, with a passio
 
 ### 👨🏽‍💻 About Me
 *   🎓 Currently studying at **Eduvos**.
-*   💻 I enjoy working across the stack, from tweaking C++ physics engines to designing sleek frontend dashboards.
+*   💻 I enjoy working across the stack, from tweaking Java physics engines to designing sleek frontend dashboards.
 *   🚀 Always looking to learn new frameworks and best practices in web and mobile development.
 *   📱 Recently transitioned my personal tech environment to iOS and exploring mobile development ecosystems.
 
 ### 🛠️ Tech Stack & Tools
-*   **Languages:** Java, Python, C++, PHP, HTML/CSS
+*   **Languages:** Java, Python, PHP, HTML/CSS
 *   **Frameworks & Libraries:** React, Flutter, Spring Boot
 *   **Tools & Deployment:** Git, GitHub Copilot, Railway
 *   **Concepts:** Financial Cybersecurity, API Development, JWT Authentication, Web Hosting
